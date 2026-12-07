@@ -1,0 +1,11 @@
+ed_name,sector,osm,lat,lon,edge,snap_m,edge_type
+Al Iman General Hospital,MOH,way/707477676,24.59972094,46.7374776,1021846797#1,405,highway.primary
+King Salman Hospital,MOH,way/227478642,24.60689053488372,46.6426628372093,227478645#8,282,highway.primary
+King Saud Medical City,MOH,way/223398037,24.627602996296293,46.69086616666667,159112266-AddedOnRampEdge,119,highway.tertiary
+Security Forces Hospital,MOI,way/387072226,24.679563696,46.724596996,1145069554#1,153,highway.primary
+King Fahad Medical City,MOH,way/53193801,24.6875042375,46.7036807625,784205727#1,208,highway.primary
+Prince Sultan Military Medical City,MOD,way/1193082860,24.691969569565217,46.71501246521739,35842266#1,97,highway.primary
+Prince Mohammed bin Abdulaziz Hospital,MOH,way/638621105,24.70836392,46.79324874,638621128#3,94,highway.tertiary
+King Khalid University Hospital,University (KSU),way/133795297,24.711323219999997,46.62135418,1346116561#0,142,highway.secondary
+Al Yamama Hospital,MOH,way/53347803,24.716151359999998,46.79374062,1327827093#1,125,highway.secondary
+"King Fahad Hospital (National Guard, KAMC)",MNGHA,way/129620151,24.74943934857143,46.85521414,331075115#28,186,highway.trunk

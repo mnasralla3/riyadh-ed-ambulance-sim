@@ -1,0 +1,16 @@
+Scenario,Policy,TTS (min),"Change vs P1, % (95% CI)",Transport (min),Offload (min),Offload >30 min (%),Not nearest ED (%),"TTS, CTAS I–II (min)",Walk-in wait (min)
+Balanced 85%,P1 Nearest,14.0,—,8.8,5.2,3.2,0,10.0,10.8
+Balanced 85%,P2 Nearest + priority,13.5,−4 (−8 to 0),8.8,4.7,3.2,0,10.0,9.0
+Balanced 85%,P3 Crowding-aware,9.7,−31 (−37 to −25),8.8,0.9,0.5,30,9.3,6.7
+Balanced 85%,P4 Crowding + priority,9.6,−31 (−37 to −25),8.7,1.0,0.6,27,9.1,7.2
+Balanced 85%,P5 P4 + forecast,9.5,−32 (−38 to −27),8.7,0.9,0.5,27,9.0,6.7
+Balanced 92%,P1 Nearest,27.2,—,8.8,18.4,7.9,0,11.2,38.2
+Balanced 92%,P2 Nearest + priority,27.0,−1 (−14 to 13),8.8,18.2,7.9,0,11.0,37.5
+Balanced 92%,P3 Crowding-aware,13.6,−50 (−62 to −39),9.5,4.0,2.5,40,10.8,21.7
+Balanced 92%,P4 Crowding + priority,12.8,−53 (−64 to −42),9.2,3.5,2.2,38,10.5,20.9
+Balanced 92%,P5 P4 + forecast,12.9,−52 (−65 to −40),9.2,3.7,2.2,37,10.2,20.6
+Unbalanced,P1 Nearest,24.4,—,8.8,15.6,6.5,0,10.7,38.6
+Unbalanced,P2 Nearest + priority,25.9,6 (−19 to 31),8.8,17.1,6.8,0,10.7,44.3
+Unbalanced,P3 Crowding-aware,12.9,−47 (−59 to −35),9.5,3.4,2.1,42,10.5,18.1
+Unbalanced,P4 Crowding + priority,12.8,−48 (−59 to −36),9.3,3.5,2.0,40,10.3,19.5
+Unbalanced,P5 P4 + forecast,12.9,−47 (−59 to −35),9.3,3.6,2.2,41,10.4,18.9

@@ -1,0 +1,8 @@
+Input,Source and licence,Use in the model
+"Road network, traffic signals, hospital locations","OpenStreetMap, exported December 2026 (ODbL)","SUMO network of 19,252 edges (4,178 km), 117 signal programmes; ED locations"
+Residential population,"WorldPop 2025 constrained 100 m grid, R2025A (CC BY 4.0)","Origins and destinations of background traffic; locations of emergency calls; ED catchments"
+EMS utilisation,"Saudi Red Crescent missions, Riyadh region (published)","22.1 missions per 1000 urban residents per year"
+MoH ED encounters and population,"MoH Statistical Yearbook 2023; 2022 census","Walk-in ED demand: 0.29 encounters per resident per year"
+National Guard ED visits,"MNGHA open data, 2022–2025 (KSA Open Data License)","Walk-in demand at King Fahad Hospital (National Guard): 464 per day"
+"ED length of stay, triage mix, shifts, admission","Ada'a national analysis, 1,572,296 visits","Lognormal holding times by CTAS level; arrival profile; admission share"
+Road congestion,"TomTom Traffic Index, Riyadh 2025","Calibration target for the travel time index"
